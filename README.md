@@ -1,6 +1,6 @@
 # Aeterna Opus
 
-[![Hugging Face Model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-orange)](https://huggingface.co/your-username/your-model-name](https://huggingface.co/NeverWinter13/aeterna-opus))
+[![Hugging Face Model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-orange)](https://huggingface.co/NeverWinter13/aeterna-opus)
 
 This repository contains the codebase and configuration for **Aeterna Opus**.
 
